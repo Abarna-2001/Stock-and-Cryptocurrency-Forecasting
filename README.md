@@ -8,7 +8,6 @@ The study investigates whether combining traditional machine learning algorithms
 
 Using historical daily market data for **Apple Inc. (AAPL)** and **Bitcoin (BTC-USD)**, multiple predictive models are developed, trained and evaluated. A hybrid **Random Forest–Long Short-Term Memory (RF–LSTM)** approach is also implemented and compared against traditional machine learning and deep learning models.
 
-This project was completed as part of my **MSc in Big Data Analytics at Sheffield Hallam University**.
 
 ## 🎯 Project Objectives
 
@@ -177,15 +176,6 @@ Open `Stock_Crypto.ipynb` and execute the cells in sequence.
 
 **Note:** Check the notebook's data-loading paths and any additional dependencies before running. Historical data retrieval through Yahoo Finance requires an internet connection.
 
-## 👩‍💻 Author
-
-**Abarna Annadurai**
-
-MSc Big Data Analytics  
-Sheffield Hallam University, United Kingdom
-
-- **GitHub:** [Abarna-2001](https://github.com/Abarna-2001)
-- **LinkedIn:** [Abarna Annadurai](https://www.linkedin.com/in/abarna-annadurai-600191186/)
 
 ## 🙏 Acknowledgements
 
