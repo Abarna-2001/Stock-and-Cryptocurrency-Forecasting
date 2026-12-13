@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project explores the application of Machine Learning and Deep Learning techniques for forecasting stock and cryptocurrency prices using historical financial market data.
+This project explores the application of Machine Learning and Deep Learning techniques for forecasting stock and cryptocurrency prices using historical financial market data. 
 
 The study investigates whether combining traditional machine learning algorithms with deep learning architectures can improve forecasting performance compared with individual models.
 
